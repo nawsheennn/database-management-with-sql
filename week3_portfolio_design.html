@@ -1,0 +1,240 @@
+<!-- Documents -> Downloads -> test.html -->
+<!DOCTYPE html>
+<head>
+    <title> Nawsheen's Portfolio </title>
+
+    <style>
+        header {
+            margin-top: 80px;
+            text-align: center;
+            font-size: 50px;
+            font-family: Arial;
+            letter-spacing: 5px;
+            word-spacing: 10px;
+            font-weight: bold;
+            color: hsl(350, 52%, 68%);
+        }
+
+        .sections {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 30px;
+            font-family: Arial;
+            letter-spacing: 5px;
+            word-spacing: 10px;
+            font-weight: bold;
+            color: hsl(350, 52%, 73%);
+            margin-bottom: 10px;
+        }
+
+        .info {
+            margin-top: 10px;
+            text-align: center;
+            font-size: 22px;
+            font-family: Arial;
+            color: hsl(350, 52%, 78%);
+            line-height: 32px;
+        }
+
+        ul {
+            list-style-type: none;
+        }
+
+        nav {
+            text-align: right;
+            /* margin-top: 15px;*/
+            position: fixed;
+            right: 0px;
+            left: 0px;
+            top: 0px;
+            background-color: white;
+            padding: 10px 15px 10px 0px;
+        }
+
+        nav a {
+            padding: 8px;
+        }
+        .project-grid {
+            row-gap: 40px;
+            column-gap: 20px;
+            margin: 40px;
+        }
+
+        .project {
+            padding: 10px;
+            border-style: dotted;
+            border-width: 4px;
+            border-color: lightpink;
+            font-family: Arial;
+        }
+
+        .project div {
+            padding: 18px;
+        }
+
+        .project-name {
+            background-color: hsl(350, 52%, 68%);
+            color: white;
+            font-size: 22px;
+        }
+
+        .langs-used {
+            background-color: hsl(350, 52%, 73%);
+            color: white;
+            font-size: 20px;
+        }
+
+        .project-desc {
+            background-color: hsl(350, 52%, 78%);
+            color: white;
+            font-size: 18px;
+            line-height: 22px;
+        }
+
+        img {
+            width: 100px;
+            height: 100px;
+            object-fit: fill;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+
+<body style="padding-bottom: 1000px;">
+    <nav >
+        <a href="#about-me" class="info"> About Me </a> 
+        <a href="#education" class="info"> Education </a> 
+        <a href="#prog" class="info"> Prog Langs </a> 
+        <a href="#projects" class="info"> Projects </a> 
+        <a href="#contact" class="info"> Contact </a> 
+    </nav>
+
+    <header> Nawsheen Sadia's Portfolio! </header>
+
+    <p class="sections" id="about-me"> About Me </p>
+    <p class="info" style="margin-bottom: 0px;"> Third year computer science student </p>
+    <p class="info" style="margin-top: 0px;"> with the perpertual fear of not making it</p>
+
+    <p class="sections" id="education"> Educational Background </p>
+    <ul class="info">
+        <li> University: North South Univeristy </li>
+        <li> Degree: Bachelor of Science in Computer Science and Engineering </li>
+        <li> Department: Electrical and Computer Engineering </li>
+        <li> Expected Graduation Date: 2026 </li>
+    </ul>
+
+    <p class="sections" id="prog"> Programming Languages: </p>
+    <ul class="info">
+        <li> C </li>
+        <li> C++ </li>
+        <li> Java</li>
+        <li> SQL </li>
+        <li> HTML </li>
+        <li> CSS </li>
+        <li> MIPS Assembly </li>
+        <li> Verilog (HDL) </li>
+        <li> ARM Assembly </li>
+    </ul>
+
+    <p class="sections" id="projects"> Projects: </p>
+    <div class="project-grid" style="display: grid; grid-template-columns: 1fr 1fr;">
+        <div class="project">
+            <div class="project-name"> Library Management System </div>
+            <div class="langs-used"> C </div>
+            <div class="project-desc"> 
+                <p>
+                    A library management system written in C with functions implemented
+                    for both the user end and the staff end. The user could borrown
+                    and return books, while the staff could maintain (i.e.
+                    add, edit, delete) a record of the library's available books.
+                </p>
+
+                <p>
+                    This was done using a files-based system, where each user had
+                    a file designated to their username to keep track of the books
+                    they had borrowed, each book had a file to keep track of which
+                    of its copies were being currently held by which users, and the
+                    library had a record of all its existing books with their relevant
+                    information stored in it.
+                </p>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-name"> Store Management System </div>
+            <div class="langs-used"> Java </div>
+            <div class="project-desc">
+                <p>
+                    A store management system written in Java with functions implemented
+                    for both the user end and the staff end. The user could add, remove
+                    and edit the quantity of products from the user's cart, before
+                    finally checking out. On the other hand, the staff could add,
+                    remove and edit the quantity of products available in the store.
+                </p>
+                
+                <p>
+                    This was done using a files-based system, where each user had
+                    a file designated to their username to keep track of the items
+                    they had added to their cart when checking out; each order had
+                    a file to record what was bought, at what time, and in what
+                    quantity; and the store had a record of all its available
+                    products with their relevant information stored in it.
+                </p>
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-name"> Computer Architecture Design </div>
+            <div class="langs-used"> Verilog (HDL) </div>
+            <div class="project-desc"> 
+                <p>
+                    A project that involved establishing an instruction set 
+                    architecture by taking guidance from the MIPS ISA, and then
+                    building a part-structural part-behavioral model using Verilog
+                    such that the hardware architecture would be able to fully
+                    implement the instruction set.
+                </p>
+
+                <p>
+                    This was done by creating individual modules for elements
+                    like adder, multiplexer, read-only memory, random-access
+                    memory, shift-left operator, 32-bit registers, decoder,
+                    32-bit arithmetic logic unit, and finally a control unit.
+                    These were then connected using a top-module called datapath
+                    to guide the flow of data from one module to the other,
+                    including both the memory and the logical modules.
+                </p>
+
+            </div>
+        </div>
+
+        <div class="project">
+            <div class="project-name"> Weather Alert Embedded System </div>
+            <div class="langs-used"> ARM Assembly </div>
+            <div class="project-desc">
+                <p>
+                    Using an STM32 board and a couple of peripherals (temperature
+                    sensor, OLED screen, buzzer), the weather alert system used
+                    ARM Assembly to pre-define a threshold temperature and humidity,
+                    beyond or below which the oled screen and the buzzer would alert
+                    the user.
+                </p>
+
+                <p>
+                    The OLED screen highlighted the temperature in red and sent out
+                    different warning texts depending on whether the temperature
+                    had fallen beneath the lower threshold or risen above the higher
+                    one. The buzzer, however, did a constant SOS beep in either situation.
+                </p> 
+            </div>
+        </div>
+        
+    </div>
+
+    <p class="sections" id="contact"> Contact: </p>
+    <p class="info"> Mail me at: 
+        <a class="info" href="mailto:nawsheen.sadia@northsouth.edu"> My uni mail </a>
+    </p>
+
+</body>
+</html>
